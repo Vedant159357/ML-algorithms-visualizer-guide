@@ -2,9 +2,9 @@
 
 An interactive, premium educational platform designed to build intuition for Machine Learning algorithms through visualization, rather than just memorizing formulas. 
 
-[👉 View Live Demo](#) *(Add deployed link here)*
+Deplyed Link : https://ml-algorithms-visualizer-guide.vercel.app/
 
-![Project Banner](https://via.placeholder.com/1000x400/faf9f6/0f172a?text=ML+Visual+Explorer)
+
 
 ## 💡 The Vision
 Machine learning is inherently geometric and visual, yet it is often taught purely through dry mathematical equations. **ML Visual Explorer** serves as an interactive textbook where you can literally play with the math. 

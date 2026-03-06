@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stone-50: #fafaf9;
+  --color-indigo-900: #312e81;
+  --color-rose-800: #9f1239;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --color-background: var(--color-stone-50);
+  --color-foreground: #0f172a;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    @apply font-sans antialiased text-slate-800;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-slate-900;
+  }
+}
